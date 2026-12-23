@@ -24,7 +24,7 @@ p{margin:0}
 ul{list-style:square;margin:0;padding-inline-start:22px}
 li::marker{color:var(--soft)}
 .wrap{max-width:1080px;margin:auto;padding-inline:24px}
-section{padding-block:56px 0}
+section{padding-block:48px 0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -178,27 +178,73 @@ section{padding-block:56px 0}
 </div></section>
 
 <style>
-.plain{margin-top:18px}
-.plain li{margin-bottom:10px;max-width:920px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;margin-top:22px}
+.cols h3{font-size:20px;margin-bottom:8px}
+.cols .item{margin-bottom:30px}
+.cols p{margin-bottom:6px}
+.cols p span{display:block;color:var(--soft)}
+@media(max-width:700px){.cols{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="service"><div class="wrap">
   <h2>Service</h2>
-  <ul class="plain">
-    <li><b>Conference organizing committee:</b> Workshop on Information Technologies and Systems (WITS) 2027</li>
-    <li><b>Seminar organizer:</b> ISOM Research Seminar Series, University of Florida, 2025–2026</li>
-    <li><b>Session chair:</b> POMS 2027 (scheduled), POMS 2026, INFORMS 2025, DSI 2025, INFORMS 2024</li>
-    <li><b>Journal reviewer:</b> Information Systems Research, MIS Quarterly, Management Science, Manufacturing &amp; Service Operations Management, Production and Operations Management, Decision Sciences, Service Science, Information &amp; Management, Electronic Commerce Research and Applications</li>
-    <li><b>Conference reviewer:</b> ICIS, CIST, HICSS</li>
-  </ul>
+  <div class="cols">
+    <div>
+      <div class="item">
+        <h3>Conference organizing committee</h3>
+        <p>WITS 2027 <span>Workshop on Information Technologies and Systems</span></p>
+      </div>
+      <div class="item">
+        <h3>Seminar organizer</h3>
+        <p>ISOM Research Seminar Series <span>University of Florida, 2025–2026</span></p>
+      </div>
+      <div class="item">
+        <h3>Session chair</h3>
+        <p>POMS 2026, 2027 (scheduled)</p>
+        <p>INFORMS 2024, 2025</p>
+        <p>DSI 2025</p>
+      </div>
+    </div>
+    <div>
+      <div class="item">
+        <h3>Journal reviewer</h3>
+        <p>Information Systems Research</p>
+        <p>MIS Quarterly</p>
+        <p>Management Science</p>
+        <p>Manufacturing &amp; Service Operations Management</p>
+        <p>Production and Operations Management</p>
+        <p>Decision Sciences</p>
+        <p>Service Science</p>
+        <p>Information &amp; Management</p>
+        <p>Electronic Commerce Research and Applications</p>
+      </div>
+      <div class="item">
+        <h3>Conference reviewer</h3>
+        <p>ICIS, CIST, HICSS</p>
+      </div>
+    </div>
+  </div>
 </div></section>
 
+<style>
+.course{margin-top:22px}
+.course h3{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 32px;font-size:20px}
+.course h3 span{font-size:17px;font-weight:400}
+.course p{color:var(--soft);margin-top:4px}
+</style>
 <section id="teaching"><div class="wrap">
   <h2>Teaching</h2>
-  <ul class="plain">
-    <li><b>Managerial Quantitative Analysis I</b> (graduate), University of Florida, Fall 2025 and Fall 2026</li>
-    <li><b>Data Visualization</b> (graduate), University of Florida, Fall 2025 and Fall 2026</li>
-    <li><b>Introduction to Programming</b> (undergraduate), UT Dallas, Fall 2022, Fall 2023, and Spring 2024</li>
-  </ul>
+  <div class="course">
+    <h3>Managerial Quantitative Analysis I (Graduate Core) <span>University of Florida</span></h3>
+    <p>Fall 2025, Fall 2026</p>
+  </div>
+  <div class="course">
+    <h3>Data Visualization (Graduate Core) <span>University of Florida</span></h3>
+    <p>Fall 2025, Fall 2026</p>
+  </div>
+  <div class="course">
+    <h3>Introduction to Programming (Undergraduate Core) <span>The University of Texas at Dallas</span></h3>
+    <p>Fall 2022, Fall 2023, Spring 2024</p>
+  </div>
 </div></section>
 </main>
 
